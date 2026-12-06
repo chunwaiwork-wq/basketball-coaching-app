@@ -3,6 +3,7 @@ import { OAuth2Client } from "google-auth-library";
 import { prisma } from "@/lib/prisma";
 import bcrypt from "bcryptjs";
 import { sendLeadNotification } from "@/lib/email";
+import { autoLinkStudent } from "@/lib/student-link";
 
 export async function GET(req: Request) {
   try {
@@ -78,10 +79,22 @@ export async function GET(req: Request) {
       await sendLeadNotification(name, email).catch(() => {});
     }
 
+    // Link to the Student the coach already created for this email (tagged
+    // lead), so their video library is populated on first login.
+    const linkedStudentId = await autoLinkStudent(user.id, email);
+    let displayName = user.name;
+    if (linkedStudentId) {
+      const fresh = await prisma.user.findUnique({
+        where: { id: user.id },
+        select: { name: true },
+      });
+      if (fresh) displayName = fresh.name;
+    }
+
     // Redirect to a special page that saves to localStorage
     const params = new URLSearchParams({
       userId: user.id.toString(),
-      userName: user.name,
+      userName: displayName,
       userEmail: user.email,
       userRole: user.role,
     });
