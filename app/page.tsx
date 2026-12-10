@@ -259,14 +259,14 @@ export default function HomePage() {
               </span>
               {mobileOpen ? "CLOSE" : "MENU"}
             </button>
-            <motion.div whileHover={{ scale: 1.02 }} className="flex items-center gap-1.5 md:gap-2 min-w-0">
+            <motion.div whileHover={{ scale: 1.02 }} className="flex items-center gap-1.5 md:gap-2.5 min-w-0">
               <img
-                src="/413opencourt_logo_white.png"
-                alt="413 OpenCourt logo"
-                className="h-6 md:h-9 w-auto object-contain shrink-0"
+                src="/413-basketball-academy-logo.png"
+                alt="413 Basketball Academy logo"
+                className="h-7 md:h-10 w-auto object-contain shrink-0"
               />
-              <span className="text-[13px] md:text-xl font-bold tracking-wider bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent whitespace-nowrap">
-                413OPENCOURT
+              <span className="text-[11px] sm:text-[13px] md:text-xl font-bold tracking-wide bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent whitespace-nowrap">
+                413 Basketball Academy
               </span>
             </motion.div>
           </div>
@@ -391,6 +391,28 @@ export default function HomePage() {
           </motion.div>
         </div>
       </section>
+
+      {/* Mission statement — sits directly above Coach Wai */}
+      <motion.section
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.7 }}
+        className="px-8 pt-12 md:pt-16 pb-2"
+      >
+        <div className="max-w-3xl mx-auto text-center">
+          <p className="text-[#E07B3C] text-xs font-bold tracking-[0.25em] uppercase mb-4">
+            Our Mission
+          </p>
+          <p className="text-2xl md:text-3xl font-extrabold leading-snug text-[#E9DFC9]">
+            Empowering the next generation to develop a champion mindset through basketball
+          </p>
+          <span
+            className="block mx-auto mt-7 h-px w-24 bg-gradient-to-r from-transparent via-[#C65A24]/60 to-transparent"
+            aria-hidden="true"
+          />
+        </div>
+      </motion.section>
 
       {/* Proof line — approved version: 4.9/5 rating + Head Coach Wai only */}
       <motion.div
