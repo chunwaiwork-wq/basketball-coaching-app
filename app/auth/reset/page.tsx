@@ -61,12 +61,12 @@ export default function ResetPasswordPage() {
       <div className="relative z-10 w-full max-w-md">
         <Link href="/" className="flex items-center justify-center gap-2 mb-8">
           <img
-            src="/413opencourt_logo_white.png"
-            alt="413 OpenCourt logo"
+            src="/413-basketball-academy-logo.png"
+            alt="413 Basketball Academy logo"
             className="h-8 w-auto object-contain"
           />
           <span className="text-lg font-bold tracking-wider bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent">
-            413OPENCOURT
+            413 Basketball Academy
           </span>
         </Link>
 

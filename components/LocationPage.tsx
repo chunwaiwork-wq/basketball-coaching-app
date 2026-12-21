@@ -107,12 +107,12 @@ export default function LocationPage({ location, slug }: { location: string; slu
           <div className="max-w-7xl mx-auto flex items-center justify-between px-4 md:px-8 py-4">
             <Link href="/" className="flex items-center gap-2 min-w-0">
               <img
-                src="/413opencourt_logo_white.png"
-                alt="413 OpenCourt logo"
+                src="/413-basketball-academy-logo.png"
+                alt="413 Basketball Academy logo"
                 className="h-7 md:h-9 w-auto object-contain shrink-0"
               />
               <span className="text-sm md:text-xl font-bold tracking-wider bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent whitespace-nowrap">
-                413OPENCOURT
+                413 Basketball Academy
               </span>
             </Link>
             <div className="flex items-center gap-3">
@@ -221,7 +221,7 @@ export default function LocationPage({ location, slug }: { location: string; slu
               />
               <img
                 src={COACH_PORTRAIT}
-                alt="Coach Wai — Head Coach at 413OPENCOURT"
+                alt="Coach Wai — Head Coach at 413 Basketball Academy"
                 width={800}
                 height={961}
                 className="relative w-60 sm:w-72 md:w-80 lg:w-96 h-auto rounded-2xl border border-[#C65A24]/30 shadow-2xl shadow-black/60"
@@ -377,7 +377,7 @@ export default function LocationPage({ location, slug }: { location: string; slu
         {/* Footer */}
         <footer className="border-t border-[#E9DFC9]/5 px-8 py-8">
           <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-[#E9DFC9]/55">
-            <span>© 2024 413OPENCOURT. All rights reserved.</span>
+            <span>© 2024 413 Basketball Academy. All rights reserved.</span>
             <div className="flex gap-6">
               <Link href="/" className="hover:text-[#E9DFC9]/85 transition-colors">Home</Link>
               <Link href="/rates" className="hover:text-[#E9DFC9]/85 transition-colors">Rates</Link>

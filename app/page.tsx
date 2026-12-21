@@ -57,7 +57,7 @@ const HOME_FAQS: { icon: string; title: string; items: { q: string; a: string }[
         a: "For group classes, our maximum standard ratio is 1 coach to 8 players. This ensures individual attention and correction during every session.",
       },
       {
-        q: "Why choose 413opencourt?",
+        q: "Why choose 413 Basketball Academy?",
         a: "We believe that every kid or adult can be empowered with good basketball skills and play with confidence. Our core principles are to ensure clarity, confidence and convenience to all coachees.",
       },
       {
@@ -429,7 +429,7 @@ export default function HomePage() {
             />
             <img
               src="/coach-wai-portrait.jpg"
-              alt="Coach Wai — Head Coach at 413OPENCOURT"
+              alt="Coach Wai — Head Coach at 413 Basketball Academy"
               width={800}
               height={961}
               decoding="async"
@@ -974,7 +974,7 @@ export default function HomePage() {
               {/* Footer */}
       <footer className="border-t border-[#E9DFC9]/5 px-8 py-8">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-[#E9DFC9]/55">
-          <span>© 2024 413OPENCOURT. All rights reserved.</span>
+          <span>© 2024 413 Basketball Academy. All rights reserved.</span>
           <div className="flex gap-6">
             <a href="#features" className="hover:text-[#E9DFC9]/85 transition-colors">Features</a>
             <a href="#testimonials" className="hover:text-[#E9DFC9]/85 transition-colors">Reviews</a>
@@ -990,7 +990,7 @@ export default function HomePage() {
 
       {/* Floating WhatsApp Button */}
       <motion.a
-        href="https://wa.me/6591885348?text=Hi%20Coach!%20I%20have%20a%20question%20about%20413OPENCOURT%20🏀"
+        href="https://wa.me/6591885348?text=Hi%20Coach!%20I%20have%20a%20question%20about%20413%20Basketball%20Academy%20🏀"
         target="_blank"
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}

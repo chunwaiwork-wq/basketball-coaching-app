@@ -86,7 +86,7 @@ export default function LeadsCRMPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "413opencourt-leads.csv";
+    a.download = "413-basketball-academy-leads.csv";
     a.click();
     URL.revokeObjectURL(url);
   };

@@ -25,7 +25,7 @@ export async function POST(request: Request) {
         `*Goals:* ${goals}`,
         `*Wants to start:* ${startDate}`,
         ``,
-        `👉 [413OPENCOURT CRM](https://basketball-coaching-app-one.vercel.app/dashboard/leads)`,
+        `👉 [413 Basketball Academy CRM](https://basketball-coaching-app-one.vercel.app/dashboard/leads)`,
       ].join("\n");
 
       await fetch(

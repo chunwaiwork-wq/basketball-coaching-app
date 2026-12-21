@@ -52,7 +52,7 @@ export async function createCalendarEvent(slot: {
 
   const event = {
     summary: `🏀 Coaching Session — ${slot.studentName}`,
-    description: `Private basketball coaching session with ${slot.studentName} at 413OPENCOURT.`,
+    description: `Private basketball coaching session with ${slot.studentName} at 413 Basketball Academy.`,
     start: {
       dateTime: startTime.toISOString(),
       timeZone: "Asia/Singapore",

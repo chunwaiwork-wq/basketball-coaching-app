@@ -137,7 +137,7 @@ async function notifyCoach(answers: Record<string, string>) {
     `*Goals:* ${answers.goals || "—"}`,
     `*Wants to start:* ${answers.startDate || "—"}`,
     ``,
-    `👉 [413OPENCOURT CRM](https://basketball-coaching-app-one.vercel.app/dashboard/leads)`,
+    `👉 [413 Basketball Academy CRM](https://basketball-coaching-app-one.vercel.app/dashboard/leads)`,
   ].join("\n");
 
   await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {

@@ -40,7 +40,7 @@ export default function RatesPage() {
             ← Back to Home
           </Link>
           <span className="text-sm font-bold tracking-wider bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent">
-            413 OPEN COURT
+            413 Basketball Academy
           </span>
         </div>
       </nav>

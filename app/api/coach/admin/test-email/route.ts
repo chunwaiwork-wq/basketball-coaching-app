@@ -23,13 +23,13 @@ export async function POST(request: Request) {
         ? `${process.env.RESEND_API_KEY.slice(0, 5)}…`
         : null,
       brevoKeyPresent: !!process.env.BREVO_API_KEY,
-      from: process.env.EMAIL_FROM || "413OPENCOURT <noreply@413opencourt.com> (default)",
+      from: process.env.EMAIL_FROM || "413 Basketball Academy <noreply@413opencourt.com> (default)",
     };
 
     const result = await sendEmail({
       to: target,
-      subject: "413OPENCOURT email test",
-      html: `<div style="font-family:Arial,sans-serif"><h2>Sending works ✅</h2><p>Diagnostic test from your 413OPENCOURT site.</p><p>Provider: <strong>${process.env.RESEND_API_KEY ? "Resend" : "Brevo"}</strong></p></div>`,
+      subject: "413 Basketball Academy email test",
+      html: `<div style="font-family:Arial,sans-serif"><h2>Sending works ✅</h2><p>Diagnostic test from your 413 Basketball Academy site.</p><p>Provider: <strong>${process.env.RESEND_API_KEY ? "Resend" : "Brevo"}</strong></p></div>`,
     });
 
     return NextResponse.json({

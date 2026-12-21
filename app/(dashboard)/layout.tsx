@@ -42,7 +42,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
             <div className="w-10 h-10 bg-gradient-to-br from-[#C65A24] to-[#A34717] rounded-xl flex items-center justify-center">
               <span className="text-lg">🏀</span>
             </div>
-            <span className="text-lg font-bold text-[#E9DFC9]">413 OPENCOURT</span>
+            <span className="text-lg font-bold text-[#E9DFC9]">413 Basketball Academy</span>
           </Link>
           <button
             type="button"
@@ -86,7 +86,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         <div className="flex items-center justify-between px-4 py-3">
           <Link href="/" className="flex items-center gap-2">
             <span className="text-xl">🏀</span>
-            <span className="font-bold text-[#E9DFC9]">413 OPENCOURT</span>
+            <span className="font-bold text-[#E9DFC9]">413 Basketball Academy</span>
           </Link>
           <button
             type="button"

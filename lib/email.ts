@@ -5,7 +5,7 @@ const TO_YOU = 214421742; // This Telegram chat
 // Sender is configurable with EMAIL_FROM (must be a verified domain/address
 // on the provider you're using).
 
-const DEFAULT_FROM = "413OPENCOURT <noreply@413opencourt.com>";
+const DEFAULT_FROM = "413 Basketball Academy <noreply@413opencourt.com>";
 
 type SendResult = {
   ok: boolean;
@@ -66,7 +66,7 @@ export async function sendEmail(opts: {
         method: "POST",
         headers: { "api-key": brevoKey, "Content-Type": "application/json" },
         body: JSON.stringify({
-          sender: { name: "413OPENCOURT", email: "413opencourt@gmail.com" },
+          sender: { name: "413 Basketball Academy", email: "413opencourt@gmail.com" },
           to: [{ email: opts.to, ...(opts.toName ? { name: opts.toName } : {}) }],
           subject: opts.subject,
           htmlContent: opts.html,
@@ -135,7 +135,7 @@ export async function sendGuideToLead(name: string, email: string) {
     `  <p>Thanks for signing up! Your free shooting guide is attached to this email.</p>`,
     `  <p>Practice these drills and watch your game improve 💪</p>`,
     `  <br/>`,
-    `  <p style="color: #666;">— Coach at <strong>413OPENCOURT</strong></p>`,
+    `  <p style="color: #666;">— Coach at <strong>413 Basketball Academy</strong></p>`,
     `</div>`,
   ].join("\n");
 
@@ -159,20 +159,20 @@ export async function sendPasswordResetEmail(
     `<div style="font-family: Arial, Helvetica, sans-serif; max-width: 480px; margin: 0 auto; background:#171717; padding:32px; border-radius:16px;">`,
     `  <h2 style="color:#E9DFC9; margin:0 0 16px;">Reset your password 🏀</h2>`,
     `  <p style="color:#E9DFC9; opacity:.8; line-height:1.6;">Hi ${name},</p>`,
-    `  <p style="color:#E9DFC9; opacity:.8; line-height:1.6;">We got a request to reset the password for your 413OPENCOURT account. Tap the button below to choose a new one.</p>`,
+    `  <p style="color:#E9DFC9; opacity:.8; line-height:1.6;">We got a request to reset the password for your 413 Basketball Academy account. Tap the button below to choose a new one.</p>`,
     `  <p style="margin:28px 0;">`,
     `    <a href="${resetUrl}" style="background:#C65A24; color:#E9DFC9; padding:14px 28px; border-radius:999px; text-decoration:none; font-weight:bold; display:inline-block;">Set a new password</a>`,
     `  </p>`,
     `  <p style="color:#E9DFC9; opacity:.55; font-size:13px; line-height:1.6;">This link expires in 30 minutes and can only be used once. If you didn't ask for this, you can safely ignore this email — your password won't change.</p>`,
     `  <p style="color:#E9DFC9; opacity:.35; font-size:11px; word-break:break-all;">If the button doesn't work, paste this into your browser:<br/>${resetUrl}</p>`,
-    `  <p style="color:#E9DFC9; opacity:.55; font-size:13px; margin-top:28px;">— 413OPENCOURT</p>`,
+    `  <p style="color:#E9DFC9; opacity:.55; font-size:13px; margin-top:28px;">— 413 Basketball Academy</p>`,
     `</div>`,
   ].join("\n");
 
   const result = await sendEmail({
     to: email,
     toName: name,
-    subject: "Reset your 413OPENCOURT password",
+    subject: "Reset your 413 Basketball Academy password",
     html,
   });
 

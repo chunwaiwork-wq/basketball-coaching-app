@@ -26,7 +26,7 @@ export default function TrialChat({ onClose }: TrialChatProps) {
   const [step, setStep] = useState(-1);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [messages, setMessages] = useState<Message[]>([
-    { id: 0, text: "🏀 Welcome to 413OPENCOURT! Let's get you set up for a free trial.", from: "bot" },
+    { id: 0, text: "🏀 Welcome to 413 Basketball Academy! Let's get you set up for a free trial.", from: "bot" },
   ]);
   const [input, setInput] = useState("");
   const [sending, setSending] = useState(false);
@@ -158,7 +158,7 @@ export default function TrialChat({ onClose }: TrialChatProps) {
             C
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[#E9DFC9] font-semibold text-sm">413OPENCOURT Coach</p>
+            <p className="text-[#E9DFC9] font-semibold text-sm">413 Basketball Academy Coach</p>
             <p className="text-[#E9DFC9]/70 text-xs">online</p>
           </div>
           <button onClick={onClose} className="text-[#E9DFC9]/70 hover:text-[#E9DFC9] p-1">

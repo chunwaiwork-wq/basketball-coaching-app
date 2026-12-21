@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Merchandise — Coming Soon | 413OPENCOURT",
+  title: "Merchandise — Coming Soon | 413 Basketball Academy",
   description:
-    "413OPENCOURT merchandise is coming soon — training gear and apparel built for players who train like they mean it. Get notified when the store opens.",
+    "413 Basketball Academy merchandise is coming soon — training gear and apparel built for players who train like they mean it. Get notified when the store opens.",
 };
 
 const NOTIFY_HREF = `https://wa.me/6591885348?text=${encodeURIComponent(
-  "Hi Coach! Please notify me when the 413OPENCOURT merchandise store opens 🏀"
+  "Hi Coach! Please notify me when the 413 Basketball Academy merchandise store opens 🏀"
 )}`;
 
 const TEASERS = [
@@ -33,12 +33,12 @@ export default function MerchandisePage() {
           <div className="max-w-7xl mx-auto flex items-center justify-between px-4 md:px-8 py-4">
             <Link href="/" className="flex items-center gap-2 min-w-0">
               <img
-                src="/413opencourt_logo_white.png"
-                alt="413 OpenCourt logo"
+                src="/413-basketball-academy-logo.png"
+                alt="413 Basketball Academy logo"
                 className="h-7 md:h-9 w-auto object-contain shrink-0"
               />
               <span className="text-sm md:text-xl font-bold tracking-wider bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent whitespace-nowrap">
-                413OPENCOURT
+                413 Basketball Academy
               </span>
             </Link>
             <div className="flex items-center gap-3">
@@ -80,7 +80,7 @@ export default function MerchandisePage() {
             <p className="text-lg md:text-xl text-[#E9DFC9]/70 max-w-2xl mx-auto leading-relaxed mb-10">
               The{" "}
               <span className="text-[#E9DFC9] font-semibold">
-                413OPENCOURT merchandise store
+                413 Basketball Academy merchandise store
               </span>{" "}
               is being built right now — training gear and apparel for players who put the work
               in. Nothing on sale yet, but it won&apos;t be long.
@@ -160,7 +160,7 @@ export default function MerchandisePage() {
         {/* Footer */}
         <footer className="border-t border-[#E9DFC9]/5 px-8 py-8">
           <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-[#E9DFC9]/55">
-            <span>© 2024 413OPENCOURT. All rights reserved.</span>
+            <span>© 2024 413 Basketball Academy. All rights reserved.</span>
             <div className="flex gap-6">
               <Link href="/" className="hover:text-[#E9DFC9]/85 transition-colors">
                 Home

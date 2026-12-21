@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationPage from "../../components/LocationPage";
 
 export const metadata: Metadata = {
-  title: "Basketball Training in Kovan | 413OPENCOURT",
+  title: "Basketball Training in Kovan | 413 Basketball Academy",
   description:
     "FREE 60-minute basketball skills assessment in Kovan, for kids and adults starting from zero. 4.9/5 Google rating. Head Coach Wai, former Division 2 player, 20 years' experience.",
 };

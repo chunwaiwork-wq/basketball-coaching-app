@@ -50,7 +50,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
         a: "For group classes, our maximum standard ratio is 1 coach to 8 players. This ensures individual attention and correction during every session.",
       },
       {
-        q: "Why choose 413opencourt?",
+        q: "Why choose 413 Basketball Academy?",
         a: "We believe that every kid or adult can be empowered with good basketball skills and play with confidence. Our core principles are to ensure clarity, confidence and convenience to all coachees.",
       },
       {
@@ -185,7 +185,7 @@ export default function FaqPage() {
             ← Back to Home
           </Link>
           <span className="text-sm font-bold tracking-wider bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent">
-            413 OPEN COURT
+            413 Basketball Academy
           </span>
         </div>
       </nav>
@@ -202,7 +202,7 @@ export default function FaqPage() {
             ❓ Frequently Asked Questions
           </h1>
           <p className="text-[#E9DFC9]/70 mt-2 max-w-xl">
-            Everything you need to know about 413 OpenCourt basketball coaching in Singapore.
+            Everything you need to know about 413 Basketball Academy basketball coaching in Singapore.
           </p>
         </motion.div>
       </header>
@@ -242,7 +242,7 @@ export default function FaqPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center mt-5">
             <a
-              href="https://wa.me/6591885348?text=Hi%20Coach!%20I%20have%20a%20question%20about%20413OPENCOURT%20🏀"
+              href="https://wa.me/6591885348?text=Hi%20Coach!%20I%20have%20a%20question%20about%20413%20Basketball%20Academy%20🏀"
               target="_blank"
               className="px-6 py-3 bg-[#E9DFC9]/10 border border-[#E9DFC9]/20 rounded-full text-sm font-bold hover:bg-[#E9DFC9]/20 transition-all"
             >

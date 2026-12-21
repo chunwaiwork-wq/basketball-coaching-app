@@ -143,7 +143,7 @@ export default function BookingsPage() {
     const fmt = (d: Date) => d.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
     const text = encodeURIComponent("🏀 Basketball Coaching Session");
     const dates = `${fmt(start)}/${fmt(end)}`;
-    const details = encodeURIComponent("Coaching session with 413OPENCOURT");
+    const details = encodeURIComponent("Coaching session with 413 Basketball Academy");
     return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${text}&dates=${dates}&details=${details}`;
   };
 

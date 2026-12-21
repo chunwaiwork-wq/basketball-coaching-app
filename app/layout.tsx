@@ -15,10 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "413OPENCOURT — Elite Basketball Training & Coaching",
-  description: "Train like a pro with 413OPENCOURT. Access NBA-style drills, pro training videos, progress tracking, and expert coaching. Start your free trial or get your free shooting guide.",
+  title: "413 Basketball Academy — Elite Basketball Training & Coaching",
+  description: "Train like a pro with 413 Basketball Academy. Access NBA-style drills, pro training videos, progress tracking, and expert coaching. Start your free trial or get your free shooting guide.",
   openGraph: {
-    title: "413OPENCOURT — Elite Basketball Training",
+    title: "413 Basketball Academy — Elite Basketball Training",
     description: "Train like NBA. Professional basketball coaching platform with pro-level drills and progress tracking.",
     type: "website",
   },

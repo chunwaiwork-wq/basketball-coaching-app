@@ -93,9 +93,9 @@ export default function SignupPage() {
       {/* Left — value props */}
       <div className="hidden lg:flex flex-1 flex-col justify-center px-16 py-16 border-r border-[#E9DFC9]/[0.06]">
         <Link href="/" className="flex items-center gap-2 mb-12">
-          <img src="/413opencourt_logo_white.png" alt="413 OpenCourt logo" className="h-9 w-auto object-contain" />
+          <img src="/413-basketball-academy-logo.png" alt="413 Basketball Academy logo" className="h-9 w-auto object-contain" />
           <span className="text-xl font-bold tracking-wider bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent">
-            413OPENCOURT
+            413 Basketball Academy
           </span>
         </Link>
 
@@ -126,7 +126,7 @@ export default function SignupPage() {
           ))}
         </div>
 
-        <p className="text-[#E9DFC9]/40 text-sm mt-12">© 2026 413OPENCOURT. All rights reserved.</p>
+        <p className="text-[#E9DFC9]/40 text-sm mt-12">© 2026 413 Basketball Academy. All rights reserved.</p>
       </div>
 
       {/* Right — signup form */}
@@ -140,7 +140,7 @@ export default function SignupPage() {
             <div className="w-14 h-14 bg-gradient-to-br from-[#C65A24] to-[#A34717] rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-[#C65A24]/25">
               <span className="text-2xl">🏀</span>
             </div>
-            <h1 className="text-2xl font-extrabold text-[#E9DFC9]">413 OPENCOURT</h1>
+            <h1 className="text-2xl font-extrabold text-[#E9DFC9]">413 Basketball Academy</h1>
           </div>
 
           <h2 className="text-3xl font-bold text-[#E9DFC9] mb-2">Create an account</h2>
