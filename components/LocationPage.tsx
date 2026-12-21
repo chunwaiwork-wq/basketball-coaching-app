@@ -69,7 +69,7 @@ const PROGRAMMES = [
     icon: "🎯",
     title: "1-to-1 / Private",
     who: "For adults",
-    price: "from $70 / session",
+    price: "from $100 / session",
     desc: "One coach, one player. Every drill built around your game, your pace and your goals.",
     color: "from-[#C65A24]/20 to-[#C65A24]/5 border-[#C65A24]/20",
   },

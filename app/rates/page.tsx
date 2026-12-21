@@ -17,7 +17,7 @@ const PLANS = [
     emoji: "🧑",
     title: "Adults",
     ages: "Ages 17+",
-    price: "from $70",
+    price: "from $100",
     per: "per session",
     accent: "from-[#E9DFC9]/15 to-[#E9DFC9]/5 border-[#E9DFC9]/20",
   },
