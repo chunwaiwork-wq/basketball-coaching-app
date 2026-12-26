@@ -259,12 +259,7 @@ export default function HomePage() {
               </span>
               {mobileOpen ? "CLOSE" : "MENU"}
             </button>
-            <motion.div whileHover={{ scale: 1.02 }} className="flex items-center gap-1.5 md:gap-2.5 min-w-0">
-              <img
-                src="/413-basketball-academy-logo.png"
-                alt="413 Basketball Academy logo"
-                className="h-7 md:h-10 w-auto object-contain shrink-0"
-              />
+            <motion.div whileHover={{ scale: 1.02 }} className="flex items-center min-w-0">
               <span className="text-[11px] sm:text-[13px] md:text-xl font-bold tracking-wide bg-gradient-to-r from-[#E9DFC9] to-[#C65A24]/85 bg-clip-text text-transparent whitespace-nowrap">
                 413 Basketball Academy
               </span>
